@@ -70,10 +70,16 @@
             <version>2.15.0.RELEASE</version>
         </dependency>
         <dependency>
-		  <groupId>com.opombanking-user</groupId>
-		  <artifactId>protos</artifactId>
-		  <version>1.0.1-SNAPSHOT</version>
-		</dependency>
+            <groupId>com.corporatebanking</groupId>
+            <artifactId>user-service</artifactId>
+            <version>0.0.1-SNAPSHOT</version>
+            <scope>compile</scope>
+        </dependency>
+        <!--        <dependency>-->
+<!--		  <groupId>com.opombanking-user</groupId>-->
+<!--		  <artifactId>protos</artifactId>-->
+<!--		  <version>1.0.1-SNAPSHOT</version>-->
+<!--		</dependency>-->
     </dependencies>
 
     <build>
