@@ -1,0 +1,34 @@
+server:
+  port: 9095
+
+spring:
+  application:
+    name: account-service
+  datasource:
+    url: jdbc:postgresql://db:5432/micro-banking-db
+    driver-class-name: org.postgresql.Driver
+    username: ${SPRING_DATASOURCE_USERNAME:bankuser}
+    password: ${SPRING_DATASOURCE_PASSWORD:bankpassword}
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 5
+      connection-timeout: 30000
+      idle-timeout: 600000
+      max-lifetime: 1800000
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:schema.sql
+      data-locations: classpath:data.sql
+
+grpc:
+  server:
+    port: 9094
+    address: 0.0.0.0
+    max-inbound-message-size: 4194304
+
+logging:
+  level:
+    org.springframework: INFO
+    com.corporatebanking: DEBUG
+    io.grpc: INFO
